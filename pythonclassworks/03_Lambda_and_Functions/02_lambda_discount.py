@@ -1,0 +1,8 @@
+# 02 lambda discount
+# Apply a short anonymous function to the supplied values.
+
+marks=list(map(int,input("enter the marks separated by space:").split()))
+updated_marks=list(filter(lambda x: min(x+5,100),marks))
+
+print("original marks:",marks)
+print("updated marks:",updated_marks)
