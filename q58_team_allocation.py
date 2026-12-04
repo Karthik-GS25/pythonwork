@@ -8,7 +8,7 @@ import random
 import math
 import sys
 
-# Student details: Name, Department, Marks
+
 students = [
     ("Anita", "CSE", 85),
     ("Rahul", "CSE", 78),
